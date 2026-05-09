@@ -1,0 +1,27 @@
+{
+  "name": "note_keep_api-devops",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZainJ5/Note_keep_api-DevOps.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ZainJ5/Note_keep_api-DevOps/issues"
+  },
+  "homepage": "https://github.com/ZainJ5/Note_keep_api-DevOps#readme",
+  "devDependencies": {
+    "eslint": "^10.3.0",
+    "jest": "^30.4.2",
+    "supertest": "^7.2.2"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
